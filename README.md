@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Remas, Cybersecurity Graduate" width="100%">
+  <img src="banner.svg" alt="Remas, Cybersecurity Graduate" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/roles.svg" alt="Hi, I'm Remas. Defensive security, phishing and email analysis, threat intelligence, secure development." width="640">
+  <img src="roles.svg" alt="Hi, I'm Remas. Defensive security, phishing and email analysis, threat intelligence, secure development." width="640">
 </p>
 
 <p align="center">
-  <img src="assets/badge-open.svg" alt="Open to cybersecurity roles">
-  <img src="assets/badge-location.svg" alt="Based in Saudi Arabia">
-  <img src="assets/badge-focus.svg" alt="Focus: defensive security">
+  <img src="badge-open.svg" alt="Open to cybersecurity roles">
+  <img src="badge-location.svg" alt="Based in Saudi Arabia">
+  <img src="badge-focus.svg" alt="Focus: defensive security">
 </p>
 
 <h2 align="center">✨ About Me ✨</h2>
@@ -49,29 +49,29 @@ const remas = {
 
 <p align="center"><b>Used in my projects</b></p>
 <p align="center">
-  <img src="assets/tech/php.svg" alt="PHP">
-  <img src="assets/tech/laravel.svg" alt="Laravel">
-  <img src="assets/tech/typescript.svg" alt="TypeScript">
-  <img src="assets/tech/javascript.svg" alt="JavaScript">
-  <img src="assets/tech/vue.svg" alt="Vue">
-  <img src="assets/tech/python.svg" alt="Python">
-  <img src="assets/tech/html5.svg" alt="HTML5">
-  <img src="assets/tech/css3.svg" alt="CSS3">
-  <img src="assets/tech/tailwind.svg" alt="Tailwind">
-  <img src="assets/tech/nodejs.svg" alt="Node.js">
-  <img src="assets/tech/sqlite.svg" alt="SQLite">
-  <img src="assets/tech/git.svg" alt="Git">
-  <img src="assets/tech/github.svg" alt="GitHub">
+  <img src="php.svg" alt="PHP">
+  <img src="laravel.svg" alt="Laravel">
+  <img src="typescript.svg" alt="TypeScript">
+  <img src="javascript.svg" alt="JavaScript">
+  <img src="vue.svg" alt="Vue">
+  <img src="python.svg" alt="Python">
+  <img src="html5.svg" alt="HTML5">
+  <img src="css3.svg" alt="CSS3">
+  <img src="tailwind.svg" alt="Tailwind">
+  <img src="nodejs.svg" alt="Node.js">
+  <img src="sqlite.svg" alt="SQLite">
+  <img src="git.svg" alt="Git">
+  <img src="github.svg" alt="GitHub">
 </p>
 
 <p align="center"><b>Also learned</b></p>
 <p align="center">
-  <img src="assets/tech/java.svg" alt="Java">
-  <img src="assets/tech/c.svg" alt="C">
-  <img src="assets/tech/cpp.svg" alt="C++">
-  <img src="assets/tech/csharp.svg" alt="C#">
-  <img src="assets/tech/bash.svg" alt="Bash">
-  <img src="assets/tech/mysql.svg" alt="MySQL">
+  <img src="java.svg" alt="Java">
+  <img src="c.svg" alt="C">
+  <img src="cpp.svg" alt="C++">
+  <img src="csharp.svg" alt="C#">
+  <img src="bash.svg" alt="Bash">
+  <img src="mysql.svg" alt="MySQL">
 </p>
 
 <h2 align="center">🌱 Currently</h2>
@@ -90,7 +90,7 @@ const remas = {
 <h2 align="center">📫 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/remas-a-9bb724441"><img src="assets/badge-linkedin.svg" alt="Connect with Remas on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/remas-a-9bb724441"><img src="badge-linkedin.svg" alt="Connect with Remas on LinkedIn"></a>
 </p>
 
 <p align="center"><i>My latest work is pinned below.</i></p>
