@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="32" viewBox="0 0 218 32" role="img" aria-label="CONNECT ON: LINKEDIN">
+  <rect width="218" height="32" rx="3" fill="#14142b"/>
+  <rect x="118" width="100" height="32" rx="3" fill="#0a66c2"/>
+  <rect x="118" width="6" height="32" fill="#0a66c2"/>
+  <text x="14" y="21" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="600" fill="#c9c9e8" letter-spacing="1.5" textLength="90" lengthAdjust="spacing">CONNECT ON</text>
+  <text x="132" y="21" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="1.5" textLength="72" lengthAdjust="spacing">LINKEDIN</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="263" height="32" viewBox="0 0 263 32" role="img" aria-label="FOCUS: DEFENSIVE SECURITY">
+  <rect width="263" height="32" rx="3" fill="#14142b"/>
+  <rect x="73" width="190" height="32" rx="3" fill="#b83b94"/>
+  <rect x="73" width="6" height="32" fill="#b83b94"/>
+  <text x="14" y="21" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="600" fill="#c9c9e8" letter-spacing="1.5" textLength="45" lengthAdjust="spacing">FOCUS</text>
+  <text x="87" y="21" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="1.5" textLength="162" lengthAdjust="spacing">DEFENSIVE SECURITY</text>
+</svg>

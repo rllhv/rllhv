@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 84" width="800" height="84" role="img" aria-label="Hi, I'm Remas. Defensive security, phishing and email analysis, threat intelligence, secure development.">
+  <style>
+    .r { opacity:0; animation: cyc 10s infinite; }
+    @keyframes cyc { 0%{opacity:0} 4%{opacity:1} 22%{opacity:1} 26%{opacity:0} 100%{opacity:0} }
+    @media (prefers-reduced-motion: reduce) { .r { animation:none; } .first { opacity:1; } }
+  </style>
+  <text x="400" y="30" text-anchor="middle" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="28" font-weight="700" fill="#8b7cf6">Hi, I'm Remas</text>
+  <text class="r first" style="animation-delay:0.0s" x="400" y="68" text-anchor="middle" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="21" font-weight="600" fill="#a99bff">Defensive Security</text>
+  <text class="r" style="animation-delay:2.5s" x="400" y="68" text-anchor="middle" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="21" font-weight="600" fill="#a99bff">Phishing &amp; Email Analysis</text>
+  <text class="r" style="animation-delay:5.0s" x="400" y="68" text-anchor="middle" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="21" font-weight="600" fill="#a99bff">Threat Intelligence</text>
+  <text class="r" style="animation-delay:7.5s" x="400" y="68" text-anchor="middle" font-family="'SF Mono','Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="21" font-weight="600" fill="#a99bff">Secure Development</text>
+</svg>

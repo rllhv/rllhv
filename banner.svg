@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Remas, Cybersecurity Graduate">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0d24"/><stop offset="0.55" stop-color="#2a1b66"/><stop offset="1" stop-color="#5a2fa8"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="250"/></clipPath>
+  </defs>
+  <style>
+    .st { opacity:.15; animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100%{opacity:.12} 50%{opacity:.95} }
+    .w1 { animation: drift 16s linear infinite; }
+    .w2 { animation: drift 11s linear infinite; }
+    .w3 { animation: drift 7s linear infinite; }
+    @keyframes drift { from{transform:translateX(0)} to{transform:translateX(-1000px)} }
+    .name { animation: float 5s ease-in-out infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+    .sub { animation: rise 1.4s ease-out both; }
+    .sub2 { animation: rise 1.4s .4s ease-out both; }
+    @keyframes rise { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+    @media (prefers-reduced-motion: reduce) { .st{animation:none;opacity:.6} .w1,.w2,.w3,.name,.sub,.sub2{animation:none} }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="250" fill="url(#bg)"/>
+  <circle class="st" cx="351" cy="52" r="1.6" fill="#ffffff" style="animation-duration:2.56s;animation-delay:2.6s"/>
+  <circle class="st" cx="568" cy="38" r="1.6" fill="#ffffff" style="animation-duration:4.4s;animation-delay:2.33s"/>
+  <circle class="st" cx="239" cy="23" r="1.2" fill="#ffffff" style="animation-duration:2.55s;animation-delay:1.73s"/>
+  <circle class="st" cx="112" cy="122" r="1.2" fill="#ffffff" style="animation-duration:2.67s;animation-delay:3.31s"/>
+  <circle class="st" cx="248" cy="29" r="2.0" fill="#ffffff" style="animation-duration:2.51s;animation-delay:2.34s"/>
+  <circle class="st" cx="246" cy="25" r="2.0" fill="#ffffff" style="animation-duration:3.04s;animation-delay:3.43s"/>
+  <circle class="st" cx="167" cy="44" r="2.0" fill="#ffffff" style="animation-duration:4.2s;animation-delay:1.23s"/>
+  <circle class="st" cx="205" cy="40" r="2.0" fill="#ffffff" style="animation-duration:2.81s;animation-delay:2.28s"/>
+  <circle class="st" cx="119" cy="30" r="2.0" fill="#ffffff" style="animation-duration:2.85s;animation-delay:0.24s"/>
+  <circle class="st" cx="716" cy="150" r="1.6" fill="#ffffff" style="animation-duration:3.42s;animation-delay:3.11s"/>
+  <circle class="st" cx="965" cy="130" r="1.6" fill="#ffffff" style="animation-duration:4.15s;animation-delay:1.2s"/>
+  <circle class="st" cx="735" cy="76" r="1.2" fill="#ffffff" style="animation-duration:3.56s;animation-delay:2.3s"/>
+  <circle class="st" cx="916" cy="101" r="2.0" fill="#ffffff" style="animation-duration:3.74s;animation-delay:1.8s"/>
+  <circle class="st" cx="94" cy="44" r="2.0" fill="#ffffff" style="animation-duration:4.07s;animation-delay:1.67s"/>
+  <circle class="st" cx="175" cy="139" r="1.6" fill="#ffffff" style="animation-duration:3.87s;animation-delay:0.16s"/>
+  <circle class="st" cx="802" cy="94" r="1.6" fill="#ffffff" style="animation-duration:3.71s;animation-delay:2.78s"/>
+  <circle class="st" cx="613" cy="130" r="1.2" fill="#ffffff" style="animation-duration:4.48s;animation-delay:3.36s"/>
+  <circle class="st" cx="505" cy="30" r="1.2" fill="#ffffff" style="animation-duration:3.08s;animation-delay:2.92s"/>
+  <circle class="st" cx="611" cy="128" r="1.6" fill="#ffffff" style="animation-duration:4.35s;animation-delay:2.87s"/>
+  <circle class="st" cx="375" cy="19" r="1.6" fill="#ffffff" style="animation-duration:3.74s;animation-delay:1.42s"/>
+  <circle class="st" cx="525" cy="29" r="1.2" fill="#ffffff" style="animation-duration:2.68s;animation-delay:3.07s"/>
+  <circle class="st" cx="273" cy="115" r="1.6" fill="#ffffff" style="animation-duration:3.49s;animation-delay:3.67s"/>
+  <g class="w1"><path d="M0,178 Q250,140 500,178 T1000,178 T1500,178 T2000,178 L2000,260 L0,260 Z" fill="#c0449f" fill-opacity="0.3"/></g>
+  <g class="w2"><path d="M0,200 Q250,170 500,200 T1000,200 T1500,200 T2000,200 L2000,260 L0,260 Z" fill="#8b5cf6" fill-opacity="0.32"/></g>
+  <g class="w3"><path d="M0,222 Q250,198 500,222 T1000,222 T1500,222 T2000,222 L2000,260 L0,260 Z" fill="#0d1117" fill-opacity="0.62"/></g>
+
+    <g class="name"><text x="500" y="118" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="-1">Remas</text></g>
+    <text class="sub" x="500" y="160" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="24" font-weight="500" fill="#e9e4ff">Cybersecurity Graduate</text>
+    <text class="sub2" x="500" y="190" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="15" fill="#d8cffa" letter-spacing="2">DEFENSIVE SECURITY  ·  THREAT ANALYSIS  ·  SECURE DEVELOPMENT</text>
+  </g>
+</svg>
